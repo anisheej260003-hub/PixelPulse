@@ -1,63 +1,48 @@
 # PixelPulse
 
-PixelPulse is a simple image search website designed to help users discover and explore beautiful images.
-
-The main idea of this project is to create a clean and easy-to-use interface where users can search for images based on their interests.
+PixelPulse is a responsive image-search website that helps users discover and explore images based on their interests. It uses the Wikimedia Commons API to fetch and display real image results.
 
 ## Features
 
-- Clean and simple homepage
-- Search bar for finding images
-- Category buttons like Nature, Space, Travel and Animals
-- Dark and modern design
-- Responsive layout for different screen sizes
-- Image gallery section for displaying results
-- Theme button in the navigation bar
+- Search for images using different keywords.
+- Category buttons for Nature, Space, Travel and Animals.
+- Dynamic image gallery with clickable image results.
+- Loading indicator while images are being fetched.
+- Friendly message when no results are found.
+- Error message when the API request fails.
+- Result count for each search.
+- Responsive layout for different screen sizes.
+
+## Design Decisions
+
+- **Dark and modern theme:** I chose a dark visual style to give the website a modern appearance and make image content stand out.
+- **Category buttons:** I added category buttons to help users explore popular topics quickly without having to think of a search keyword.
 
 ## Technologies Used
 
 - HTML
 - CSS
 - JavaScript
+- Wikimedia Commons API
 
 ## Project Structure
 
-PixelPulse/
-│
-├── index.html
-├── main.css
-├── script.js
-└── README.md
-
-### index.html
-Contains the main structure and content of the website.
-
-### main.css
-Contains the styling, layout, colors, spacing and responsive design.
-
-### script.js
-Will be used for the interactive features and image search functionality.
-
-### README.md
-Contains information about the project.
+- `index.html` – Main structure and content of the website.
+- `main.css` – Styling, layout, colors and responsive design.
+- `script.js` – Image search, API requests and dynamic rendering.
+- `README.md` – Project documentation.
 
 ## How to Run
 
-1. Download or clone the project.
+1. Clone or download this repository.
 2. Open the project folder.
 3. Open `index.html` in a browser.
-4. The PixelPulse homepage will appear.
+4. Enter a search keyword to explore images.
 
-## Future Improvements
+## Live Demo
 
-In the future, the project can be improved by:
-
-- Connecting an image search API
-- Showing real image search results
-- Adding more categories
-- Adding image details
-- Adding more interactive features
+Add your deployed website URL here after deployment.
 
 ## About the Project
 
-PixelPulse is created as a web development project to practice HTML, CSS and JavaScript while building a real-world style image discovery website.
+PixelPulse was created as a web development project to practise HTML, CSS and JavaScript while building an interactive image-discovery application.
