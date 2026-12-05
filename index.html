@@ -1,0 +1,147 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PixelPulse | Visual Discovery</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <h2 class="logo">PixelPulse.</h2>
+
+        <p class="nav-tagline">YOUR VISUAL DISCOVERY SPACE</p>
+
+    </nav>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero">
+
+            <p class="eyebrow">EXPLORE · DISCOVER · INSPIRE</p>
+
+            <h1>
+                Explore the world<br>
+                through <span>images.</span>
+            </h1>
+
+            <p class="description">
+                Find inspiration, discover new places,
+                and explore beautiful visuals.
+            </p>
+
+
+            <!-- Search Form -->
+            <form id="search-form">
+
+                <label for="search-input" class="sr-only">
+                    Search for images
+                </label>
+
+                <input
+                    type="search"
+                    id="search-input"
+                    placeholder="What would you like to discover?"
+                >
+
+                <button type="submit" id="search-button">
+                    Search
+                </button>
+
+                <button type="reset" id="clear-button">
+                    Clear
+                </button>
+
+            </form>
+
+
+            <!-- Category Suggestions -->
+            <div class="categories">
+
+                <p>EXPLORE POPULAR TOPICS</p>
+
+                <div class="category-list">
+
+                    <button type="button">Nature</button>
+
+                    <button type="button">Architecture</button>
+
+                    <button type="button">Travel</button>
+
+                    <button type="button">Animals</button>
+
+                    <button type="button">Space</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Gallery Section -->
+        <section class="gallery">
+
+            <div class="gallery-heading">
+
+                <div>
+                    <p class="gallery-label">YOUR COLLECTION</p>
+
+                    <h2>Discover something new.</h2>
+                </div>
+
+                <p id="result-count">
+                    Your results will appear here
+                </p>
+
+            </div>
+
+
+            <!-- Empty Results Container -->
+            <section id="results"></section>
+
+
+            <!-- Empty State -->
+            <div class="empty-state">
+
+                <div class="empty-icon">✧</div>
+
+                <h3>Your visual journey starts here.</h3>
+
+                <p>
+                    Search for a topic to discover
+                    beautiful images.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>PixelPulse. © 2026 | Discover more, every day.</p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
