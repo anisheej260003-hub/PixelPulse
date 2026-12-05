@@ -393,3 +393,41 @@ footer {
     }
 
 }
+
+/* Image result cards */
+
+#results {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e5e0d5;
+  transition: transform 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card a {
+  display: block;
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.card p {
+  padding: 12px;
+  color: #174D3C;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
